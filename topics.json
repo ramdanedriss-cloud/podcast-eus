@@ -1,0 +1,485 @@
+{
+  "bookTitle": "Écho-endoscopie digestive (L. Palazzo, CFE / Springer)",
+  "driveFileId": "1eRuZMUuNZRhxG8RlE-8HVZPL69F_r5uA",
+  "localPdf": "/Users/drissramdane/.gemini/antigravity/scratch/podcast-quotidien/source.pdf",
+  "pageOffset": 12,
+  "topics": [
+    {
+      "number": 28,
+      "section": "Pancréas",
+      "title": "Cancers du pancréas",
+      "author": "B. Pujol, B. Napoléon, L. Palazzo",
+      "bookPage": 237,
+      "status": "pending",
+      "endBookPage": 244
+    },
+    {
+      "number": 9,
+      "section": "Œsophage",
+      "title": "Cancer de l'œsophage",
+      "author": "P. Burtin",
+      "bookPage": 71,
+      "status": "pending",
+      "endBookPage": 80
+    },
+    {
+      "number": 21,
+      "section": "Biliaire",
+      "title": "Lithiase biliaire",
+      "author": "F. Prat",
+      "bookPage": 201,
+      "status": "pending",
+      "endBookPage": 208
+    },
+    {
+      "number": 14,
+      "section": "Estomac",
+      "title": "Cancer de l'estomac",
+      "author": "M. Giovannini, E. Bories",
+      "bookPage": 109,
+      "status": "pending",
+      "endBookPage": 112
+    },
+    {
+      "number": 37,
+      "section": "Rectum",
+      "title": "Tumeurs du rectum",
+      "author": "G. Roseau",
+      "bookPage": 299,
+      "status": "pending",
+      "endBookPage": 306
+    },
+    {
+      "number": 48,
+      "section": "Thérapeutique",
+      "title": "Drainage des cavités kystiques",
+      "author": "M. Barthet",
+      "bookPage": 369,
+      "status": "pending",
+      "endBookPage": 374
+    },
+    {
+      "number": 45,
+      "section": "Anus",
+      "title": "Abcès et fistules anales",
+      "author": "M. Barthet",
+      "bookPage": 345,
+      "status": "pending",
+      "endBookPage": 352
+    },
+    {
+      "number": 3,
+      "section": "Technique & Ponction",
+      "title": "Technique de la ponction écho-endoscopiquement guidée",
+      "author": "J.-M. Godchaux",
+      "bookPage": 13,
+      "status": "pending",
+      "endBookPage": 22
+    },
+    {
+      "number": 46,
+      "section": "Médiastin",
+      "title": "Écho-endoscopie du médiastin",
+      "author": "J.-M. Godchaux",
+      "bookPage": 353,
+      "status": "pending",
+      "endBookPage": 364
+    },
+    {
+      "number": 19,
+      "section": "Anatomie bilio-pancréatique",
+      "title": "Anatomie bilio-pancréatique",
+      "author": "L. Palazzo",
+      "bookPage": 169,
+      "status": "pending",
+      "endBookPage": 194
+    },
+    {
+      "number": 29,
+      "section": "Pancréas",
+      "title": "Tumeurs kystiques du pancréas",
+      "author": "L. Palazzo, D. O'Toole",
+      "bookPage": 245,
+      "status": "pending",
+      "endBookPage": 256
+    },
+    {
+      "number": 10,
+      "section": "Œsophage",
+      "title": "Tumeurs sous-muqueuses de l'œsophage",
+      "author": "L. Palazzo",
+      "bookPage": 81,
+      "status": "pending",
+      "endBookPage": 92
+    },
+    {
+      "number": 24,
+      "section": "Biliaire",
+      "title": "Tumeurs de la voie biliaire principale",
+      "author": "M. Barthet",
+      "bookPage": 219,
+      "status": "pending",
+      "endBookPage": 224
+    },
+    {
+      "number": 16,
+      "section": "Estomac",
+      "title": "Tumeurs sous-muqueuses de l'estomac",
+      "author": "B. Landi, L. Palazzo",
+      "bookPage": 125,
+      "status": "pending",
+      "endBookPage": 146
+    },
+    {
+      "number": 39,
+      "section": "Rectum",
+      "title": "Endométriose",
+      "author": "G. Roseau",
+      "bookPage": 313,
+      "status": "pending",
+      "endBookPage": 320
+    },
+    {
+      "number": 47,
+      "section": "Thérapeutique",
+      "title": "Bloc cœliaque",
+      "author": "P. Deprez",
+      "bookPage": 365,
+      "status": "pending",
+      "endBookPage": 368
+    },
+    {
+      "number": 43,
+      "section": "Anus",
+      "title": "Cancers de l'anus",
+      "author": "E. Bories",
+      "bookPage": 333,
+      "status": "pending",
+      "endBookPage": 338
+    },
+    {
+      "number": 4,
+      "section": "Technique & Ponction",
+      "title": "Ponction sous écho-endoscopie : cytologie et histologie en cytobloc",
+      "author": "M.P. Dupré, G. Monges, M. Fabre",
+      "bookPage": 23,
+      "status": "pending",
+      "endBookPage": 42
+    },
+    {
+      "number": 30,
+      "section": "Pancréas",
+      "title": "Tumeurs endocrines du pancréas",
+      "author": "D. O'Toole, L. Palazzo",
+      "bookPage": 257,
+      "status": "pending",
+      "endBookPage": 268
+    },
+    {
+      "number": 11,
+      "section": "Œsophage",
+      "title": "Troubles moteurs primitifs de l'œsophage",
+      "author": "C. Boustière",
+      "bookPage": 93,
+      "status": "pending",
+      "endBookPage": 98
+    },
+    {
+      "number": 25,
+      "section": "Biliaire",
+      "title": "Ampullome vatérien",
+      "author": "B. Napoléon",
+      "bookPage": 225,
+      "status": "pending",
+      "endBookPage": 228
+    },
+    {
+      "number": 15,
+      "section": "Estomac",
+      "title": "Lymphomes gastriques",
+      "author": "M. Lévy",
+      "bookPage": 113,
+      "status": "pending",
+      "endBookPage": 124
+    },
+    {
+      "number": 38,
+      "section": "Rectum",
+      "title": "Tumeurs villeuses, non glandulaires et rétrorectales",
+      "author": "C. Lefort",
+      "bookPage": 307,
+      "status": "pending",
+      "endBookPage": 312
+    },
+    {
+      "number": 49,
+      "section": "Thérapeutique",
+      "title": "Anastomoses bilio-digestives",
+      "author": "M. Giovannini, E. Bories",
+      "bookPage": 375,
+      "status": "pending",
+      "endBookPage": 380
+    },
+    {
+      "number": 44,
+      "section": "Anus",
+      "title": "Incontinence anale",
+      "author": "V. de Parades, I. Etienney, N. Fathallah",
+      "bookPage": 339,
+      "status": "pending",
+      "endBookPage": 344
+    },
+    {
+      "number": 5,
+      "section": "Technique & Ponction",
+      "title": "Élastographie guidée par écho-endoscopie",
+      "author": "M. Giovannini, E. Bories",
+      "bookPage": 43,
+      "status": "pending",
+      "endBookPage": 48
+    },
+    {
+      "number": 31,
+      "section": "Pancréas",
+      "title": "Pancréatites chroniques",
+      "author": "L. Buscail",
+      "bookPage": 269,
+      "status": "pending",
+      "endBookPage": 278
+    },
+    {
+      "number": 8,
+      "section": "Œsophage",
+      "title": "Différents types d'examen de l'œsophage",
+      "author": "P. Burtin",
+      "bookPage": 63,
+      "status": "pending",
+      "endBookPage": 70
+    },
+    {
+      "number": 22,
+      "section": "Biliaire",
+      "title": "Affections de la vésicule biliaire autres que la lithiase",
+      "author": "A. Aubert",
+      "bookPage": 209,
+      "status": "pending",
+      "endBookPage": 214
+    },
+    {
+      "number": 17,
+      "section": "Estomac",
+      "title": "Les différentes gastropathies à gros plis",
+      "author": "C. Boustière, T.H. Helbert",
+      "bookPage": 147,
+      "status": "pending",
+      "endBookPage": 152
+    },
+    {
+      "number": 36,
+      "section": "Rectum",
+      "title": "Écho-endoscopie rectale (sonde souple)",
+      "author": "E. Bories",
+      "bookPage": 295,
+      "status": "pending",
+      "endBookPage": 298
+    },
+    {
+      "number": 50,
+      "section": "Thérapeutique",
+      "title": "Anastomoses pancréatico-digestives",
+      "author": "P. Deprez",
+      "bookPage": 381,
+      "status": "pending",
+      "endBookPage": 384
+    },
+    {
+      "number": 41,
+      "section": "Anus",
+      "title": "Écho-endoscopie anale – Examen radial",
+      "author": "V. de Parades, I. Etienney, N. Fathallah",
+      "bookPage": 325,
+      "status": "pending",
+      "endBookPage": 328
+    },
+    {
+      "number": 6,
+      "section": "Technique & Ponction",
+      "title": "Écho-endoscopie de contraste",
+      "author": "B. Napoléon",
+      "bookPage": 49,
+      "status": "pending",
+      "endBookPage": 54
+    },
+    {
+      "number": 32,
+      "section": "Pancréas",
+      "title": "Algorithme : pancréatites aiguës non A-non B",
+      "author": "L. Buscail",
+      "bookPage": 279,
+      "status": "pending",
+      "endBookPage": 282
+    },
+    {
+      "number": 7,
+      "section": "Œsophage",
+      "title": "Œsophage – Anatomie",
+      "author": "L. Mangialavori",
+      "bookPage": 55,
+      "status": "pending",
+      "endBookPage": 62
+    },
+    {
+      "number": 23,
+      "section": "Biliaire",
+      "title": "Affections non tumorales et non lithiasiques de la VBP",
+      "author": "A. Aubert",
+      "bookPage": 215,
+      "status": "pending",
+      "endBookPage": 218
+    },
+    {
+      "number": 18,
+      "section": "Estomac",
+      "title": "Hypertension portale",
+      "author": "P. Castellani",
+      "bookPage": 153,
+      "status": "pending",
+      "endBookPage": 168
+    },
+    {
+      "number": 33,
+      "section": "Rectum",
+      "title": "Écho-endoscopie rectale – Anatomie",
+      "author": "G. Roseau",
+      "bookPage": 283,
+      "status": "pending",
+      "endBookPage": 290
+    },
+    {
+      "number": 51,
+      "section": "Thérapeutique",
+      "title": "Traitement des tumeurs macrokystiques du pancréas",
+      "author": "M. Barthet",
+      "bookPage": 385,
+      "status": "pending",
+      "endBookPage": 386
+    },
+    {
+      "number": 42,
+      "section": "Anus",
+      "title": "Écho-endoscopie anale – Examen linéaire",
+      "author": "M. Gasmi",
+      "bookPage": 329,
+      "status": "pending",
+      "endBookPage": 332
+    },
+    {
+      "number": 20,
+      "section": "Technique & Ponction",
+      "title": "Examen par minisonde endo-canalaire",
+      "author": "B. Napoléon",
+      "bookPage": 195,
+      "status": "pending",
+      "endBookPage": 200
+    },
+    {
+      "number": 27,
+      "section": "Biliaire",
+      "title": "Algorithme : obstacles biliaires et pancréatites aiguës biliaires",
+      "author": "F. Prat",
+      "bookPage": 231,
+      "status": "pending",
+      "endBookPage": 236
+    },
+    {
+      "number": 13,
+      "section": "Estomac",
+      "title": "Différents types d'examen de l'estomac",
+      "author": "T. Helbert",
+      "bookPage": 105,
+      "status": "pending",
+      "endBookPage": 108
+    },
+    {
+      "number": 34,
+      "section": "Rectum",
+      "title": "Sondes rectales radiales rigides",
+      "author": "C. Boustière",
+      "bookPage": 291,
+      "status": "pending",
+      "endBookPage": 292
+    },
+    {
+      "number": 52,
+      "section": "Thérapeutique",
+      "title": "Techniques écho-endoscopiques de destruction tumorale",
+      "author": "M. Barthet",
+      "bookPage": 387,
+      "status": "pending",
+      "endBookPage": 388
+    },
+    {
+      "number": 40,
+      "section": "Anus",
+      "title": "Écho-endoscopie anale – Anatomie normale",
+      "author": "V. de Parades, I. Etienney, N. Fathallah",
+      "bookPage": 321,
+      "status": "pending",
+      "endBookPage": 324
+    },
+    {
+      "number": 2,
+      "section": "Technique & Ponction",
+      "title": "Bases de la connaissance, matériel et séméiologie échographique",
+      "author": "C. Boustière, G. Roseau",
+      "bookPage": 5,
+      "status": "pending",
+      "endBookPage": 12
+    },
+    {
+      "number": 26,
+      "section": "Biliaire",
+      "title": "Tumeurs du duodénum",
+      "author": "B. Napoléon",
+      "bookPage": 229,
+      "status": "pending",
+      "endBookPage": 230
+    },
+    {
+      "number": 12,
+      "section": "Estomac",
+      "title": "Anatomie gastrique",
+      "author": "L. Mangialavori",
+      "bookPage": 99,
+      "status": "pending",
+      "endBookPage": 104
+    },
+    {
+      "number": 35,
+      "section": "Rectum",
+      "title": "Écho-anatomie ano-rectale (sonde linéaire)",
+      "author": "E. Assenat, P. Senesse",
+      "bookPage": 293,
+      "status": "pending",
+      "endBookPage": 294
+    },
+    {
+      "number": 53,
+      "section": "Thérapeutique",
+      "title": "Écho-endoscopie interventionnelle et hypertension portale",
+      "author": "P. Castellani",
+      "bookPage": 389,
+      "status": "pending",
+      "endBookPage": 390
+    },
+    {
+      "number": 54,
+      "section": "Thérapeutique",
+      "title": "Autres applications thérapeutiques",
+      "author": "M. Barthet",
+      "bookPage": 391,
+      "status": "pending",
+      "endBookPage": 399
+    }
+  ]
+}
