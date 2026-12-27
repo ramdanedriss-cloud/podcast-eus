@@ -1,10 +1,17 @@
-name: Daily EUS Podcast (6h Brussels)
+name: Daily EUS Podcast (2x/day Brussels)
 
 on:
   schedule:
     # 05:00 UTC = 06:00 CET (Europe/Brussels winter time)
     - cron: "0 5 * * *"
+    # 17:00 UTC = 18:00 CET (Europe/Brussels winter time)
+    - cron: "0 17 * * *"
   workflow_dispatch:
+    inputs:
+      count:
+        description: "Number of episodes to generate immediately (1-10)"
+        required: false
+        default: "1"
 
 permissions:
   contents: write
@@ -36,10 +43,11 @@ jobs:
       - name: Install dependencies
         run: pip install --quiet pypdf requests edge-tts mutagen
 
-      - name: Generate and register today's episode
+      - name: Generate and register episode(s)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: gemini-3.5-flash-lite
+          EPISODE_COUNT: ${{ inputs.count || '1' }}
         run: python scripts/generate_daily.py
 
       - name: Commit and push updated site
