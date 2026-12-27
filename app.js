@@ -603,7 +603,7 @@
   }
 
   // Init
-  fetch("./episodes.json")
+  fetch(`./episodes.json?t=${Date.now()}`, { cache: "no-store" })
     .then(r => {
       if (!r.ok) throw new Error(`HTTP ${r.status}`);
       return r.json();
