@@ -10,8 +10,10 @@
       "title": "Cancers du pancréas",
       "author": "B. Pujol, B. Napoléon, L. Palazzo",
       "bookPage": 237,
-      "status": "pending",
-      "endBookPage": 244
+      "status": "done",
+      "endBookPage": 244,
+      "publishedDate": "2026-12-27",
+      "file": "audio/2026-12-27-ch28-cancers-du-pancreas.mp3"
     },
     {
       "number": 9,
