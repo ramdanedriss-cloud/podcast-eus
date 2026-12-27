@@ -91,7 +91,7 @@ def generate_script(topic: dict, chapter_text: str) -> list[dict]:
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not api_key:
         raise SystemExit("ERROR: GEMINI_API_KEY secret is not set.")
-    model = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+    model = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
 
     source_block = (
         f"Voici le texte extrait du chapitre du livre :\n\n{chapter_text}\n\n"
