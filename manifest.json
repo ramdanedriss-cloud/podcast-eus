@@ -1,0 +1,15 @@
+{
+  "name": "EUS Quotidien",
+  "short_name": "EUS Quotidien",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0c0e18",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
