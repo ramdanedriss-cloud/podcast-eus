@@ -21,8 +21,10 @@
       "title": "Cancer de l'œsophage",
       "author": "P. Burtin",
       "bookPage": 71,
-      "status": "pending",
-      "endBookPage": 80
+      "status": "done",
+      "endBookPage": 80,
+      "publishedDate": "2026-12-27",
+      "file": "audio/2026-12-27-ch09-cancer-de-l-oesophage.mp3"
     },
     {
       "number": 21,
@@ -30,8 +32,10 @@
       "title": "Lithiase biliaire",
       "author": "F. Prat",
       "bookPage": 201,
-      "status": "pending",
-      "endBookPage": 208
+      "status": "done",
+      "endBookPage": 208,
+      "publishedDate": "2026-12-27",
+      "file": "audio/2026-12-27-ch21-lithiase-biliaire.mp3"
     },
     {
       "number": 14,
@@ -39,8 +43,10 @@
       "title": "Cancer de l'estomac",
       "author": "M. Giovannini, E. Bories",
       "bookPage": 109,
-      "status": "pending",
-      "endBookPage": 112
+      "status": "done",
+      "endBookPage": 112,
+      "publishedDate": "2026-12-27",
+      "file": "audio/2026-12-27-ch14-cancer-de-l-estomac.mp3"
     },
     {
       "number": 37,
@@ -48,8 +54,10 @@
       "title": "Tumeurs du rectum",
       "author": "G. Roseau",
       "bookPage": 299,
-      "status": "pending",
-      "endBookPage": 306
+      "status": "done",
+      "endBookPage": 306,
+      "publishedDate": "2026-12-27",
+      "file": "audio/2026-12-27-ch37-tumeurs-du-rectum.mp3"
     },
     {
       "number": 48,
@@ -57,8 +65,10 @@
       "title": "Drainage des cavités kystiques",
       "author": "M. Barthet",
       "bookPage": 369,
-      "status": "pending",
-      "endBookPage": 374
+      "status": "done",
+      "endBookPage": 374,
+      "publishedDate": "2026-12-27",
+      "file": "audio/2026-12-27-ch48-drainage-des-cavites-kystiques.mp3"
     },
     {
       "number": 45,

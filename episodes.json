@@ -1,5 +1,60 @@
 [
   {
+    "id": "ch48-drainage-des-cavites-kystiques",
+    "title": "Ch. 48 — Drainage des cavités kystiques",
+    "speaker": "M. Barthet",
+    "date": "2026-12-27",
+    "year": "2026",
+    "category": "Thérapeutique",
+    "file": "audio/2026-12-27-ch48-drainage-des-cavites-kystiques.mp3",
+    "sizeBytes": 1373328,
+    "duration": 228.9
+  },
+  {
+    "id": "ch37-tumeurs-du-rectum",
+    "title": "Ch. 37 — Tumeurs du rectum",
+    "speaker": "G. Roseau",
+    "date": "2026-12-27",
+    "year": "2026",
+    "category": "Rectum",
+    "file": "audio/2026-12-27-ch37-tumeurs-du-rectum.mp3",
+    "sizeBytes": 1699056,
+    "duration": 283.2
+  },
+  {
+    "id": "ch14-cancer-de-l-estomac",
+    "title": "Ch. 14 — Cancer de l'estomac",
+    "speaker": "M. Giovannini, E. Bories",
+    "date": "2026-12-27",
+    "year": "2026",
+    "category": "Estomac",
+    "file": "audio/2026-12-27-ch14-cancer-de-l-estomac.mp3",
+    "sizeBytes": 2119248,
+    "duration": 353.2
+  },
+  {
+    "id": "ch21-lithiase-biliaire",
+    "title": "Ch. 21 — Lithiase biliaire",
+    "speaker": "F. Prat",
+    "date": "2026-12-27",
+    "year": "2026",
+    "category": "Biliaire",
+    "file": "audio/2026-12-27-ch21-lithiase-biliaire.mp3",
+    "sizeBytes": 1425168,
+    "duration": 237.5
+  },
+  {
+    "id": "ch09-cancer-de-l-oesophage",
+    "title": "Ch. 9 — Cancer de l'œsophage",
+    "speaker": "P. Burtin",
+    "date": "2026-12-27",
+    "year": "2026",
+    "category": "Œsophage",
+    "file": "audio/2026-12-27-ch09-cancer-de-l-oesophage.mp3",
+    "sizeBytes": 1533600,
+    "duration": 255.6
+  },
+  {
     "id": "ch28-cancers-du-pancreas",
     "title": "Ch. 28 — Cancers du pancréas",
     "speaker": "B. Pujol, B. Napoléon, L. Palazzo",
