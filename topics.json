@@ -76,8 +76,10 @@
       "title": "Abcès et fistules anales",
       "author": "M. Barthet",
       "bookPage": 345,
-      "status": "pending",
-      "endBookPage": 352
+      "status": "done",
+      "endBookPage": 352,
+      "publishedDate": "2026-12-28",
+      "file": "audio/2026-12-28-ch45-abces-et-fistules-anales.mp3"
     },
     {
       "number": 3,
