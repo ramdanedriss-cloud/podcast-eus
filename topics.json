@@ -98,8 +98,10 @@
       "title": "Écho-endoscopie du médiastin",
       "author": "J.-M. Godchaux",
       "bookPage": 353,
-      "status": "pending",
-      "endBookPage": 364
+      "status": "done",
+      "endBookPage": 364,
+      "publishedDate": "2026-12-29",
+      "file": "audio/2026-12-29-ch46-echo-endoscopie-du-mediastin.mp3"
     },
     {
       "number": 19,
