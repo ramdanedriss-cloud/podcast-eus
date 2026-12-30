@@ -131,8 +131,10 @@
       "title": "Tumeurs sous-muqueuses de l'œsophage",
       "author": "L. Palazzo",
       "bookPage": 81,
-      "status": "pending",
-      "endBookPage": 92
+      "status": "done",
+      "endBookPage": 92,
+      "publishedDate": "2026-12-30",
+      "file": "audio/2026-12-30-ch10-tumeurs-sous-muqueuses-de-l-oesophage.mp3"
     },
     {
       "number": 24,
