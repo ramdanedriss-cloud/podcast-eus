@@ -153,8 +153,10 @@
       "title": "Tumeurs sous-muqueuses de l'estomac",
       "author": "B. Landi, L. Palazzo",
       "bookPage": 125,
-      "status": "pending",
-      "endBookPage": 146
+      "status": "done",
+      "endBookPage": 146,
+      "publishedDate": "2026-12-31",
+      "file": "audio/2026-12-31-ch16-tumeurs-sous-muqueuses-de-l-estomac.mp3"
     },
     {
       "number": 39,
