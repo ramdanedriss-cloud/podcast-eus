@@ -142,8 +142,10 @@
       "title": "Tumeurs de la voie biliaire principale",
       "author": "M. Barthet",
       "bookPage": 219,
-      "status": "pending",
-      "endBookPage": 224
+      "status": "done",
+      "endBookPage": 224,
+      "publishedDate": "2026-12-31",
+      "file": "audio/2026-12-31-ch24-tumeurs-de-la-voie-biliaire-principale.mp3"
     },
     {
       "number": 16,
