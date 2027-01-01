@@ -175,8 +175,10 @@
       "title": "Bloc cœliaque",
       "author": "P. Deprez",
       "bookPage": 365,
-      "status": "pending",
-      "endBookPage": 368
+      "status": "done",
+      "endBookPage": 368,
+      "publishedDate": "2027-01-01",
+      "file": "audio/2027-01-01-ch47-bloc-coeliaque.mp3"
     },
     {
       "number": 43,
