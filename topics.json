@@ -164,8 +164,10 @@
       "title": "Endométriose",
       "author": "G. Roseau",
       "bookPage": 313,
-      "status": "pending",
-      "endBookPage": 320
+      "status": "done",
+      "endBookPage": 320,
+      "publishedDate": "2027-01-01",
+      "file": "audio/2027-01-01-ch39-endometriose.mp3"
     },
     {
       "number": 47,
