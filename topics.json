@@ -186,8 +186,10 @@
       "title": "Cancers de l'anus",
       "author": "E. Bories",
       "bookPage": 333,
-      "status": "pending",
-      "endBookPage": 338
+      "status": "done",
+      "endBookPage": 338,
+      "publishedDate": "2027-01-02",
+      "file": "audio/2027-01-02-ch43-cancers-de-l-anus.mp3"
     },
     {
       "number": 4,
